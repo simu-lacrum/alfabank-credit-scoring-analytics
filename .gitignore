@@ -1,0 +1,14 @@
+# Сырые тяжёлые датасеты (превышают лимиты репозитория)
+*.csv
+*.parquet
+*.pq
+*.zip
+
+# Кэш и служебные файлы Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
